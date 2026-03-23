@@ -3,3 +3,5 @@ Semana 2: Commits
 Semana 3: Ramas
 Semana 4: Fusiones
 Semana 5: Revision final
+Semana 5: Entrega final
+
