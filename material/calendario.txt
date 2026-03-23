@@ -2,5 +2,9 @@ Semana 1: Presentación
 Semana 2: Commits
 Semana 3: Ramas
 Semana 4: Fusiones
+<<<<<<< HEAD
 Semana 5: Revision Final
 Semana 6: Envio
+=======
+Semana 5: Entrega final
+>>>>>>> origin/gestion/fechas
