@@ -6,3 +6,10 @@ Repositorio preparado para un examen teórico-práctico de Git.
 - docs
 - material
 - alumnos
+
+## Objetivos
+- Crear ramas
+- Registrar commits
+- Fusionar cambios
+- Resolver conflictos
+- Consultar historial
