@@ -3,3 +3,4 @@ Semana 2: Commits
 Semana 3: Ramas
 Semana 4: Fusiones
 Semana 5: Examen
+Semana 6: Reeditar
